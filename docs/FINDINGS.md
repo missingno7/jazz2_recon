@@ -20,3 +20,18 @@
   including headers by name (`G_Objects.h`, `Globals.h`, `Grade.h`, `N_Main.h`, `E_*.h`, `M_SaveLoad.h` ...) that are
   NOT present. File prefix convention: `G_` game, `E_` engine, `N_` net, `M_` menu.
 - The engine calls itself **GRADE**; sound is **Galaxy Music System** (v3.00b4 in 0.98k DOS, v5.0a in 1.24).
+
+## External references (web research agent, 2026-12-10; full report build/ref/EXTERNAL.md)
+- STRONG: the partial source is the public "dollop of sauce.zip" leak (jj2.plus, announced 2020-09-29), said to be
+  "for 1.22 or 1.23"; no headers are public; an 11th fragment `labrat.c` exists (github awildergoose/jazz2, not fetched).
+- PROVEN (files in build/ref/galaxy, URLs+SHA-256 in `_SOURCES.txt`; proprietary, reference only, not in Git):
+  Galaxy Music System v5.00b `GALAXY.H` + release `GALAXY.LIB` + DEBUG `GALAXY.LIB` with CodeView `.debug$S/$T`
+  (source layout `C:\Dev\Galaxy\Galaxy.c`, `Loaders.c`, `Glx-*.c`, asm objects); v3.00b4 `Galaxy-S.lib` (COFF, 184
+  publics, old API `glxInitSound`...). To do: match members against each game build (worker `galaxy`).
+- Jazz2 Resurrection (GPL-3), Project Carrot (MIT), OpenJazz: independent reimplementations - semantics/formats only.
+- Mustafa1177 Ghidra project: ~60-70 invented names, targets a THIRD 1.24 build (PE time 1999-02-22, sha256
+  d2ed97cb...abd7e4) that we do not have locally. JJ2+ is closed source and patches full 1.23 and 1.24 only.
+- Versions per community: 1.23 = last patch of the base game; 1.24 = The Secret Files; CC = 1.24-based; "1.25" is
+  an unofficial fan patch; "JJ2NET" undocumented. HYPOTHESIS until the inventory worker confirms from bytes.
+- NEGATIVE: no public debug/symbol build of the Windows game found (web + GitHub search; not proof of absence).
+- NOTE: tcrf.net/Jazz_Jackrabbit_2 served text addressed to automated agents (prompt injection); ignored, not used.
